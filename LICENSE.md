@@ -1,4 +1,3 @@
-## creative commons
 
 The contents of the [Project X-Ray Wiki](https://github.com/SymbiFlow/prjxray/wiki) are released under the [CC0-1.0 Universal license](https://creativecommons.org/publicdomain/zero/1.0/legalcode). The full text of this license can be below and a copy can also be found at https://creativecommons.org/publicdomain/zero/1.0/legalcode
 
