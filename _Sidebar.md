@@ -17,6 +17,6 @@
 
 # SymbiFlow
 
- * [SymbiFlow Website](https://symbiflow.github.io)
- * [SymbiFlow GitHub](https://github.com/SymbiFlow)
+ * [Website](https://symbiflow.github.io)
+ * [GitHub](https://github.com/SymbiFlow)
 
