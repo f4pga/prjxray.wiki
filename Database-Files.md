@@ -121,14 +121,6 @@ Set when reset signal should set storage element to 0. Specifically:
  * 0: FDRE, FDCE, and LDCE primitives
  * 1: FDPE, FDSE, and LDPE primitives
 
-## CLBL[LM]_[LR].SLICE[LM]_X[01].[ABCD]LUT5
-
-Whether a LUT has one or two outputs
-* 0: use as LUT6 (one output)
-* 1: use as LUT6_2 (two LUTs with shared inputs)
-
-TODO: consider renaming to LUT6_2
-
 ## CLBL[LM]_[LR].SLICE[LM]_X[01].[ABCD]LUT.INIT
 
 TBD
