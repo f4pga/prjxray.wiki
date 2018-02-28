@@ -5,7 +5,6 @@ Fanout effect timing info. IIRC I saw about 20% variation across things
 # Node
 
 The following fields are consistent across wire name (ie L/R doesn't effect):
-* SPEED_CLASS
 * COST_CODE
 * COST_CODE_NAME
 * IS_BAD
@@ -13,7 +12,8 @@ The following fields are consistent across wire name (ie L/R doesn't effect):
 * IS_GND
 * IS_VCC
 
-The following do vary:
+The following vary:
+* SPEED_CLASS
 * IS_PIN
 * IS_INPUT_PIN
 * IS_OUTPUT_PIN
