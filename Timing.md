@@ -2,9 +2,9 @@ Notes on creating a device timing model
 
 Fanout effect timing info. IIRC I saw about 20% variation across things
 
-# Node
+# Wire
 
-The following fields are consistent across wire name (ie L/R doesn't effect):
+The following fields are consistent across node name (ie L/R doesn't effect):
 * COST_CODE
 * IS_INPUT_PIN
 * IS_OUTPUT_PIN
