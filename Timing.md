@@ -4,9 +4,18 @@ Fanout effect timing info. IIRC I saw about 20% variation across things
 
 Speed JSON: generate using timfuz, currently on a branch in mcmasterg repo. TODO: commit to DB
 
+# Speed models
+
 Speed indexes seem to indicate varying timing models. Names are documented in the speed JSON. 65535 is a special value with unclear meaning. Not every name has a non-65535 speed index, but no two names have the same speed index. speed_index applies to both wires and pips.
 
 A lot of speed model info can be dumped using get_speed_models. However, this only gives names and not detailed model info
+
+Sample types:
+ * bel_delay
+ * wire
+ * pass_transistor
+
+There are a few meta models of type "content_version" such as the one named "xilinx"
 
 # Wire
 
