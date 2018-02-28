@@ -6,6 +6,27 @@ Fanout effect timing info. IIRC I saw about 20% variation across things
 
 The following fields are consistent across wire name (ie L/R doesn't effect):
 * COST_CODE
+* IS_INPUT_PIN
+* IS_OUTPUT_PIN
+* IS_PART_OF_BUS
+* NUM_INTERSECTS
+* NUM_TILE_PORTS
+* SPEED_INDEX
+* TILE_PATTERN_OFFSET
+
+The following vary:
+* ID_IN_TILE_TYPE
+* IS_CONNECTED
+* NUM_DOWNHILL_PIPS
+* NUM_PIPS
+* NUM_UPHILL_PIPS
+* TILE_NAME
+
+
+# Node
+
+The following fields are consistent across wire name (ie L/R doesn't effect):
+* COST_CODE
 * COST_CODE_NAME
 * IS_BAD
 * IS_COMPLETE
