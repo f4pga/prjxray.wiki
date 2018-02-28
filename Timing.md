@@ -15,3 +15,7 @@ A few interesting comparisons
   * Everything else the same
 * IS_PIN differences
 * IS_INPUT_PIN differences
+* PIN_WIRE differences
+  * NAME:CLBLM_R_X3Y199/CLBLM_M_COUT_N NUM_WIRES:1 IS_PIN:0 SPEED_CLASS:333
+  * NAME:CLBLM_R_X15Y195/CLBLM_M_COUT_N NUM_WIRES:2 IS_PIN:1 SPEED_CLASS:1098
+
