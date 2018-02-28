@@ -2,6 +2,12 @@ Notes on creating a device timing model
 
 Fanout effect timing info. IIRC I saw about 20% variation across things
 
+Speed JSON: generate using timfuz, currently on a branch in mcmasterg repo. TODO: commit to DB
+
+Speed indexes seem to indicate varying timing models. Names are documented in the speed JSON. 65535 is a special value with unclear meaning. Not every name has a non-65535 speed index, but no two names have the same speed index. speed_index applies to both wires and pips.
+
+A lot of speed model info can be dumped using get_speed_models. However, this only gives names and not detailed model info
+
 # Wire
 
 The following fields are consistent across node name (ie L/R doesn't effect):
@@ -24,6 +30,16 @@ The following vary:
 
 
 # Node
+
+Node's have "cost codes". I'm unclear what these are used for as presumably wires are used for the actual timing model. Maybe these are used for timing based placement?
+
+Sample cost codes:
+* 0: GENERIC
+* 1: DOUBLE
+* 2: INPUT
+* 3: BENTQUAD
+
+Seed sped JSON for full list
 
 The following fields are consistent across wire name (ie L/R doesn't effect):
 * COST_CODE
