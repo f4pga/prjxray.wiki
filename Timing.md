@@ -14,7 +14,7 @@ A few interesting comparisons
 
 PIN_WIRE: sometimes 65535
 
-The following fields are consistent across (site type, wire name) tuples:
+The following fields are consistent across wire name (ie L/R doesn't effect):
   * SPEED_CLASS
   * COST_CODE
   * COST_CODE_NAME
