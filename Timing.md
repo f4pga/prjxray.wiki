@@ -4,6 +4,8 @@ Fanout effect timing info. IIRC I saw about 20% variation across things
 
 Speed JSON: generate using timfuz, currently on a branch in mcmasterg repo. TODO: commit to DB
 
+I also have some preliminary timing numbers in my repo. Needs to be adjusted to include wires (all the info is there / expected easy). Needs some tweaks for min/max, but can run it for max today to generate a baseline at least
+
 # Speed models
 
 Speed indexes seem to indicate varying timing models. Names are documented in the speed JSON. 65535 is a special value with unclear meaning. Not every name has a non-65535 speed index, but no two names have the same speed index. speed_index applies to both wires and pips.
