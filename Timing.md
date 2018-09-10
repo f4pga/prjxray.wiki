@@ -1,5 +1,7 @@
 Notes on creating a device timing model
 
+2018-09-10: working on a much more detailed README. This will initially go into timfuz, but parts may be moved here. Probably put generic things here and tool specific things in the README.
+
 Fanout effect timing info. IIRC I saw about 20% variation across things
 
 Speed JSON: generate using timfuz, currently on a branch in mcmasterg repo. TODO: commit to DB
