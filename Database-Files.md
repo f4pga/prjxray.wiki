@@ -1,1 +1,0 @@
-Moved to https://prjxray.readthedocs.io/en/latest/format/db.html
